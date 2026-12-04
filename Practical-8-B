@@ -10,10 +10,10 @@ void setup()
 void loop()
 {
   lcd_1.setCursor(0,0);
-  lcd_1.print("Purva Akare");
+  lcd_1.print("Saksham Lende");
   delay(2000);
   lcd_1.setCursor(0,1);
-  lcd_1.print("26070521304");
+  lcd_1.print("26070521076");
   delay(2000);
   lcd_1.clear();
 }
